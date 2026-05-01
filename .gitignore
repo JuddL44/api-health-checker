@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docview
+
+# Build output
+bin/
+obj/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+nupkg/
+packages/
+
+# dotnet tool manifest
+.config/dotnet-tools.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
